@@ -556,8 +556,10 @@ export function NewRequest() {
   }, [location.state])
 
   useEffect(() => {
-    chatEndRef.current?.scrollIntoView({ behavior: 'smooth' })
-  }, [step, busy])
+    if (busy) {
+      chatEndRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    }
+  }, [busy])
 
   const handleFirstMessage = (e) => {
     e.preventDefault()

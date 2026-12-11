@@ -229,15 +229,29 @@ Open the local development URL displayed by Vite (`http://localhost:5173`).
 
 ## 📸 Screenshots & Demo
 
-Add screenshots of the following once the redesigned interface is ready:
+### Sign In
+![CampusCare Sign In](docs/screenshots/01-login.png)
 
-- Student Portal
-- AI Triage Interface
-- Routing Recommendation
-- Staff Dashboard
-- Case Tracking
+### Student Portal
+![Student Portal](docs/screenshots/02-student-portal.png)
 
-**Live Demo:** Add deployment URL when available.
+### AI Triage Interface
+![AI Triage Interface](docs/screenshots/03-ai-triage.png)
+
+### Routing Recommendation
+![Routing Recommendation](docs/screenshots/04-routing-result.png)
+
+### Case Tracking
+![Case Tracking](docs/screenshots/05-case-tracking.png)
+
+### Staff Dashboard
+![Staff Dashboard](docs/screenshots/06-staff-dashboard.png)
+
+### Staff Case Details
+![Staff Case Details](docs/screenshots/07-staff-case-details.png)
+
+### Admin Overview & Analytics
+![Admin Overview](docs/screenshots/08-admin-overview.png)
 
 ---
 
