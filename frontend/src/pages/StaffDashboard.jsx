@@ -22,15 +22,15 @@ export function Analytics({ a }) {
   return (
     <div className="grid lg:grid-cols-3 gap-5">
       <Section title="Department Workload" subtitle="Requests routed by primary department" className="lg:col-span-2">
-        <div className="h-60">
+        <div className="h-64">
           <ResponsiveContainer>
-            <BarChart data={a.by_department} layout="vertical" margin={{ left: 32, right: 16 }}>
+            <BarChart data={a.by_department} layout="vertical" margin={{ left: 12, right: 20 }}>
               <XAxis type="number" allowDecimals={false} tick={{ fontSize: 11, fill: '#64748B' }} />
-              <YAxis type="category" dataKey="name" width={155} tick={{ fontSize: 11, fill: '#334155' }} />
+              <YAxis type="category" dataKey="name" width={165} tick={{ fontSize: 11, fill: '#334155' }} />
               <Tooltip
                 contentStyle={{ borderRadius: '0.75rem', border: '1px solid #E2E8F0', fontSize: '12px' }}
               />
-              <Bar dataKey="count" fill="#1E3A8A" radius={[0, 6, 6, 0]} />
+              <Bar dataKey="count" fill="#1E3A8A" radius={[0, 6, 6, 0]} isAnimationActive={false} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -58,7 +58,7 @@ export function Analytics({ a }) {
             <BarChart data={a.by_priority}>
               <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#64748B' }} />
               <Tooltip contentStyle={{ borderRadius: '0.75rem', border: '1px solid #E2E8F0', fontSize: '12px' }} />
-              <Bar dataKey="count" radius={[4, 4, 0, 0]}>
+              <Bar dataKey="count" radius={[4, 4, 0, 0]} isAnimationActive={false}>
                 {a.by_priority.map((p) => (
                   <Cell key={p.name} fill={PRIO_COLORS[p.name]} />
                 ))}

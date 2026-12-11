@@ -648,7 +648,7 @@ export function NewRequest() {
         </div>
 
         {/* Conversation stream */}
-        <div className="p-5 sm:p-6 space-y-5 bg-paper/30 max-h-[65vh] overflow-y-auto">
+        <div className="p-5 sm:p-6 space-y-5 bg-paper/30">
           {/* AI Greeting */}
           <div className="flex items-start gap-3 max-w-2xl">
             <div className="h-8 w-8 rounded-full bg-brand-tint text-brand flex items-center justify-center shrink-0 mt-0.5">
